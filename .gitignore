@@ -1,0 +1,15 @@
+# Build directories
+/build/
+/build/**
+
+# Compiled binaries
+*.lib
+*.pyd
+*.exe
+*.o
+*.obj
+
+# IDE/Editor files (if applicable)
+.vscode/
+.vs/
+*.user
